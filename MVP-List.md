@@ -10,12 +10,25 @@ Amajon, an Amazon clone, is an e-commerce website that allows users to find, buy
 * Users will not be able to checkout without logging in
 
 ### 3. Product Listings (04/23/2022, 2 days) (Read)
+* Create Home page with products from different departments
+* Add nonfunctioning search bar
+* Show products of each department with department page
+* Make each image a link to its product page 
+* Add 'Add to Cart' to product page
 
 ### 4. Shopping Cart (4/25/2022, 1 day) (Create, Read, Update, Destroy)
+* Make 'Add to Cart' button on product pages functional
+* Show list of all added items
+* Allow users to remove items
+* Add checkout functionality
 
 ### 5. Reviews (4/26/2022, 1 day) (Create, Read, Update, Destroy)
+* Create section in product pages for reviews
+* Allow users to add and remove reviews
 
 ### 6. Search (4/27/2022, 2 days) (Read)
+* Makes page containing searched items
+* Make dropdown appear during typing
 
 ### 7.  Production README (04/29/2022, 0.5 days) 
 * Description of clone functionality
