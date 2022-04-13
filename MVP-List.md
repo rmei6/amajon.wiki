@@ -1,6 +1,6 @@
 # MVP List
 
-Amajon, an Amazon clone, is an e-commerce website that allows users to find, buy, and review products. This clone will only feature Korean products.
+Amajon, an Amazon clone, is an e-commerce website that allows users to find, buy, and review products. This clone will mainly feature Korean products.
 
 ### 1. Hosting on Heroku (04/21/2022, 0.5 days)
 
