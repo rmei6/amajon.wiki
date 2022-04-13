@@ -37,7 +37,7 @@ Amajon, an Amazon clone, is an e-commerce website that allows users to find, buy
 * Show prominent features and discuss what roadblocks faced and how they were solved
 * Code snippets and screenshots/gifs to show functionality
 
-### Bonuses:
+### Bonus:
 * Shopping Lists
 * Recommended Products
 * Save for Later in Cart
