@@ -1,3 +1,6 @@
+## `HTML`
+* `GET /` - `StaticPagesController#root`
+
 ## `users`
 * `POST` `/api/users` - Create new user
 * `GET` `/api/users/:id` - Get past user purchases
