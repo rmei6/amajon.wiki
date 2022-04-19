@@ -83,6 +83,15 @@
           body: 'this product is okay',
           rating: 3
         }
-    }
+    },
+    ui: {
+        loading: true/false,
+        modal: true/false
+    },
+    errors: {
+        login: ["Invalid email/password"],
+        reviewForm: ["Review can't be blank"]
+    },
+    session: {currentUserId: 3}
 }
 ``` 
