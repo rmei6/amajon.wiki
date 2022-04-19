@@ -1,1 +1,18 @@
-TBD
+* /
+  * splash
+* /login
+  * sessionForm
+* /signup
+  * sessionForm
+* /products
+  * productsShow
+* /products/:id
+  * productsIndex
+* /departments
+  * departmentShow
+* /reviews/new
+  * reviewsForm
+* /reviews/:id/edit
+  * reviewsForm
+* /cart
+  * cartIndex
