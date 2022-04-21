@@ -20,9 +20,9 @@
 |-------------------|-----------|-----------------------|
 | `id`              | integer   | not null, primary key |
 | `name`            | string    | not null, indexed     |
-| `description`     | string    | not null              |
+| `description`     | text      | not null              |
 | `department`      | string    | not null              |
-| `price`           | integer   | not null              |
+| `price`           | float     | not null              |
 | `created at`      | datetime  | not null              |
 | `updated at`      | datetime  | not null              |
 
