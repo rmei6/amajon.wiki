@@ -1,7 +1,7 @@
 Welcome to the amajon wiki!
 
 # Amajon Design Documents
-Amajon Live
+[Amajon Live](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
 
 * [MVP List](https://github.com/rmei6/amajon/wiki/MVP-List)
 * [Database Schema](https://github.com/rmei6/amajon/wiki/Database-Schema)
