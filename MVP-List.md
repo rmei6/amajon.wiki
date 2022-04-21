@@ -8,6 +8,7 @@ Amajon, an Amazon clone, is an e-commerce website that allows users to find, buy
 * Users can create a new account, log in to their existing account, and log out
 * Users can use a demo login to access the website without creating an account
 * Users will not be able to checkout without logging in
+* Render the appropriate errors for the user on wrong input for sign in/sign up
 
 ### 3. Product Listings (04/23/2022, 2 days) (Read)
 * Create Home page with products from different departments
