@@ -5,9 +5,9 @@
 * /signup
   * sessionForm
 * /products
-  * productsShow
-* /products/:id
   * productsIndex
+* /products/:id
+  * productsShow
 * /departments
   * departmentShow
 * /reviews/new
