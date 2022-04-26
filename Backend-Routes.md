@@ -8,6 +8,7 @@
 
 ## `products`
 * `GET /api/products/:id` - Get product based on id
+* `GET /api/products` - Get all products
 
 ## `departments`
 * `GET /api/departments/:id` - Get products based on department
