@@ -16,17 +16,18 @@
 * `has_one cart`
 
 ## `products`
-| Column Name       | Data Type | Details               |
-|-------------------|-----------|-----------------------|
-| `id`              | integer   | not null, primary key |
-| `name`            | string    | not null, indexed     |
-| `description`     | text      | not null              |
-| `department`      | string    | not null              |
-| `price`           | float     | not null              |
-| `created at`      | datetime  | not null              |
-| `updated at`      | datetime  | not null              |
+| Column Name       | Data Type | Details                        |
+|-------------------|-----------|--------------------------------|
+| `id`              | integer   | not null, primary key          |
+| `name`            | string    | not null, indexed              |
+| `description`     | string    | not null                       |
+| `department_id`   | integer    | not null, index, foreign key   |
+| `price`           | float     | not null                       |
+| `created at`      | datetime  | not null                       |
+| `updated at`      | datetime  | not null                       |
 
 * index on `name`
+* index on `description_id` 
 * `has_many reviews`
 
 ## `cart`
