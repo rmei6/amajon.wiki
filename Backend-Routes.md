@@ -1,5 +1,5 @@
 ## `HTML`
-* `GET /` - `StaticPagesController#root`
+* `GET /` - `static_pages#root`
 
 ## `users`
 * `POST /api/users` - Create new user
@@ -8,6 +8,9 @@
 
 ## `products`
 * `GET /api/products/:id` - Get product based on id
+
+## `departments`
+* `GET /api/departments/:id` - Get products based on department
 
 ## `cart`
 * `POST /api/cart/:id` - Add to cart
