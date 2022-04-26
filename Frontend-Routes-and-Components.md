@@ -8,7 +8,7 @@
   * productsIndex
 * /products/:id
   * productsShow
-* /departments
+* /departments/:id
   * departmentShow
 * /reviews/new
   * reviewsForm
