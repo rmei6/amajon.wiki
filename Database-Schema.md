@@ -29,6 +29,15 @@
 * index on `name`
 * index on `description_id` 
 * `has_many reviews`
+* `belongs_to department`
+
+## `departments`
+| Column Name       | Data Type | Details                        |
+|-------------------|-----------|--------------------------------|
+| `id`              | integer   | not null, primary key          |
+| `name`            | string    | not null                       |
+
+* `has_many products`
 
 ## `cart`
 | Column Name  | Data Type | Details                            |
