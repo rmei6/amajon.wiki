@@ -6,6 +6,10 @@
 * `GET /api/users/:id` - Get past user purchases
 * `PATCH /api/users/:id` - Update user account
 
+## `session`
+* `DELETE /api/session` - Delete session
+* `POST /api/session` - Create new session
+
 ## `products`
 * `GET /api/products/:id` - Get product based on id
 * `GET /api/products` - Get all products
